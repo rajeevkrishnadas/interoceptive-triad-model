@@ -1,0 +1,313 @@
+{
+  "signature_sweep_u0.1": {
+    "D": [
+      {
+        "level": 0.0,
+        "sd": 0.0889,
+        "stress": 0.004,
+        "bias": 0.002,
+        "chronic_drift": 0.0306
+      },
+      {
+        "level": 0.2,
+        "sd": 0.1422,
+        "stress": 0.0133,
+        "bias": 0.0031,
+        "chronic_drift": 0.0347
+      },
+      {
+        "level": 0.4,
+        "sd": 0.2175,
+        "stress": 0.0484,
+        "bias": 0.0037,
+        "chronic_drift": 0.0382
+      },
+      {
+        "level": 0.6,
+        "sd": 0.2774,
+        "stress": 0.1318,
+        "bias": 0.0039,
+        "chronic_drift": 0.0401
+      },
+      {
+        "level": 0.8,
+        "sd": 0.3094,
+        "stress": 0.3132,
+        "bias": 0.0033,
+        "chronic_drift": 0.0387
+      }
+    ],
+    "P": [
+      {
+        "level": 0.0,
+        "sd": 0.0952,
+        "stress": 0.0046,
+        "bias": 0.0023,
+        "chronic_drift": 0.0317
+      },
+      {
+        "level": 0.2,
+        "sd": 0.0954,
+        "stress": 0.0041,
+        "bias": 0.0025,
+        "chronic_drift": 0.0341
+      },
+      {
+        "level": 0.4,
+        "sd": 0.0957,
+        "stress": 0.0035,
+        "bias": 0.0032,
+        "chronic_drift": 0.0428
+      },
+      {
+        "level": 0.6,
+        "sd": 0.0963,
+        "stress": 0.0026,
+        "bias": 0.0065,
+        "chronic_drift": 0.0886
+      },
+      {
+        "level": 0.8,
+        "sd": 0.0966,
+        "stress": 0.0016,
+        "bias": 0.0259,
+        "chronic_drift": 0.3603
+      }
+    ],
+    "X": [
+      {
+        "level": 0.0,
+        "sd": 0.0952,
+        "stress": 0.0046,
+        "bias": 0.0023,
+        "chronic_drift": 0.0317
+      },
+      {
+        "level": 0.2,
+        "sd": 0.0822,
+        "stress": 0.0028,
+        "bias": 0.2024,
+        "chronic_drift": 0.031
+      },
+      {
+        "level": 0.4,
+        "sd": 0.0744,
+        "stress": 0.0018,
+        "bias": 0.4024,
+        "chronic_drift": 0.0302
+      },
+      {
+        "level": 0.6,
+        "sd": 0.0691,
+        "stress": 0.0013,
+        "bias": 0.6025,
+        "chronic_drift": 0.0295
+      },
+      {
+        "level": 0.8,
+        "sd": 0.0653,
+        "stress": 0.001,
+        "bias": 0.8026,
+        "chronic_drift": 0.0287
+      }
+    ]
+  },
+  "attractor_states_u0.1": {
+    "Healthy": {
+      "state": [
+        0.048,
+        0.0,
+        0.0
+      ],
+      "bias": 0.0019,
+      "sd": 0.094,
+      "stress": 0.0045,
+      "burden_drive": 0.0133,
+      "burden_drive_chronic": 0.015,
+      "var": 0.0089,
+      "bias2": 0.0
+    },
+    "D-dominant (prodrome, illustrative)": {
+      "state": [
+        0.6,
+        0.05,
+        0.02
+      ],
+      "bias": 0.022,
+      "sd": 0.2833,
+      "stress": 0.1219,
+      "burden_drive": 0.2031,
+      "burden_drive_chronic": 0.1961,
+      "var": 0.0808,
+      "bias2": 0.0005
+    },
+    "P-dominant (beta = 0.2)": {
+      "state": [
+        0.653,
+        0.711,
+        0.164
+      ],
+      "bias": 0.1827,
+      "sd": 0.3979,
+      "stress": 0.0381,
+      "burden_drive": 0.2315,
+      "burden_drive_chronic": 0.3685,
+      "var": 0.1594,
+      "bias2": 0.0341
+    },
+    "Mixed": {
+      "state": [
+        0.568,
+        0.487,
+        0.628
+      ],
+      "bias": 0.6315,
+      "sd": 0.3746,
+      "stress": 0.0161,
+      "burden_drive": 0.5561,
+      "burden_drive_chronic": 0.6162,
+      "var": 0.1411,
+      "bias2": 0.399
+    },
+    "Delta-dominant": {
+      "state": [
+        0.51,
+        0.213,
+        0.695
+      ],
+      "bias": 0.6957,
+      "sd": 0.3289,
+      "stress": 0.0183,
+      "burden_drive": 0.6111,
+      "burden_drive_chronic": 0.6526,
+      "var": 0.1087,
+      "bias2": 0.4841
+    },
+    "Encapsulated Delta": {
+      "state": [
+        0.035,
+        0.0,
+        0.726
+      ],
+      "bias": 0.728,
+      "sd": 0.0623,
+      "stress": 0.001,
+      "burden_drive": 0.5349,
+      "burden_drive_chronic": 0.5796,
+      "var": 0.0039,
+      "bias2": 0.53
+    }
+  },
+  "loop_phi0.0": {
+    "t=9": {
+      "D": 0.048,
+      "P": 0.0,
+      "X": 0.0,
+      "H": 0.002
+    },
+    "t=30": {
+      "D": 0.573,
+      "P": 0.506,
+      "X": 0.621,
+      "H": 0.11
+    },
+    "t=100": {
+      "D": 0.568,
+      "P": 0.487,
+      "X": 0.628,
+      "H": 0.513
+    },
+    "t=299": {
+      "D": 0.568,
+      "P": 0.487,
+      "X": 0.628,
+      "H": 0.721
+    }
+  },
+  "loop_phi0.3": {
+    "t=9": {
+      "D": 0.048,
+      "P": 0.0,
+      "X": 0.0,
+      "H": 0.002
+    },
+    "t=30": {
+      "D": 0.576,
+      "P": 0.507,
+      "X": 0.622,
+      "H": 0.111
+    },
+    "t=100": {
+      "D": 0.585,
+      "P": 0.492,
+      "X": 0.63,
+      "H": 0.519
+    },
+    "t=299": {
+      "D": 0.592,
+      "P": 0.494,
+      "X": 0.63,
+      "H": 0.73
+    }
+  },
+  "weakest_effective_aD_during_treatment": {
+    "H0": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8
+    ],
+    "phi=0.0": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "phi=0.15": [
+      1.0,
+      0.975,
+      0.975,
+      0.95,
+      0.95,
+      0.95,
+      0.925,
+      0.925,
+      0.9
+    ],
+    "phi=0.3": [
+      0.975,
+      0.95,
+      0.95,
+      0.925,
+      0.9,
+      0.875,
+      0.85,
+      0.825,
+      0.8
+    ]
+  },
+  "published_intervention_check": {
+    "note": "Supplementary Fig. 1f intervention (k_D 1.2, c_Delta 0.8, c_P 0.6, u = 0) with phi = 0.3 and H fixed at 1 (load 0.3)",
+    "end_state": [
+      0.07,
+      0.001,
+      0.0
+    ]
+  },
+  "H_after_300_units_mixed": 0.723,
+  "treatment_start_state_mixed": [
+    0.568,
+    0.487,
+    0.628
+  ]
+}
